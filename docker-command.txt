@@ -1,0 +1,18 @@
+docker build -t ailaysa/transeditor:1.0
+--build-arg VITE_APP_BASE_URL=https://api.beta.ailaysa.com \
+--build-arg VITE_APP_COOKIE_DOMAIN=ailaysa.com \
+--build-arg VITE_APP_USER_PORTAL_HOST=https://userportal.beta.ailaysa.com \
+--build-arg VITE_APP_LOGIN_REDIRECT_URL=https://ailaysa.com \ 
+--build-arg VITE_APP_MARKETPLACE_HOST=https://marketplace.beta.ailaysa.com/ \
+--build-arg VITE_APP_LOGIN_URL=https://auth.beta.ailaysa.com \
+--build-arg VITE_APP_PLAN_COOKIE_KEY_NAME=planbeta \
+--build-arg VITE_APP_USER_COOKIE_KEY_NAME=userbeta \
+--build-arg VITE_APP_CHAT_BASE_URL=https://chat.ailaysa.com \
+--build-arg VITE_APP_STRAPI_BASE_URL=https://content.ailaysa.com \
+--build-arg VITE_APP_TRANSEDITOR_PORT = https://transeditor.beta.ailaysa.com \
+--build-arg VITEATE_SOURCEMAP=false \
+--build-arg VITE_APP_AI_GEN_URL = https://aigen.beta.ailaysa.com \
+--build-arg VITE_APP_AI_CANVAS_STAGING_API=https://aicanvas.ailaysa.com \
+--build-arg VITE_APP_DESIGNER_HOST=https://designer.beta.ailaysa.com \
+--build-arg VITE_APP_SENTRY_DSN=https://5b5d7c8a11511f6aca58e77b7a5f9236@o1164258.ingest.us.sentry.io/4507265876819968 \
+.
